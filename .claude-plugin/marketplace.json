@@ -1,0 +1,12 @@
+{
+  "name": "meysure",
+  "description": "The Meysure plugin for Claude.",
+  "owner": { "name": "Meysure", "url": "https://meysure.com/" },
+  "plugins": [
+    {
+      "name": "meysure",
+      "source": "./",
+      "description": "Measure drawings and report quantities from your Meysure projects."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meysure": {
+      "type": "http",
+      "url": "https://mcp.meysure.com/mcp"
+    }
+  }
+}

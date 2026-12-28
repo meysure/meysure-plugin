@@ -1,0 +1,14 @@
+{
+  "name": "meysure",
+  "displayName": "Meysure",
+  "version": "0.1.0",
+  "description": "Measure drawings and report quantities from your Meysure projects.",
+  "author": { "name": "Meysure", "url": "https://meysure.com/" },
+  "homepage": "https://meysure.com/en/claude/",
+  "documentationUrl": "https://meysure.com/en/claude/",
+  "privacyPolicyUrl": "https://meysure.com/en/privacy/",
+  "repository": "https://github.com/meysure/meysure-plugin",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["drawings", "measurement", "takeoff", "floor-plan"]
+}
