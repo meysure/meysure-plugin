@@ -5,7 +5,7 @@ Measure drawings and report quantities in your [Meysure](https://meysure.com/) p
 ## Get started
 
 1. In [Meysure](https://app.meysure.com/), sign in and choose **MCP → Share projects**. Keep that tab open.
-2. In Claude Code, install this plugin, then connect Meysure when Claude asks:
+2. In Claude Code 2.1.275 or later, install this plugin, then connect Meysure when Claude asks:
 
    ```
    /plugin install meysure --marketplace meysure/meysure-plugin
