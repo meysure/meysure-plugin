@@ -1,9 +1,11 @@
 ---
 name: measure-drawing
-description: Measure, count, calibrate or correct measurements on a drawing in Meysure. Use when the user asks to measure or count something on a plan, set a page's scale, or change saved measurements.
+description: Measure, count, calibrate or correct measurements on a drawing in Meysure. Use when the user asks to measure or count something on a plan, set a page's scale, or change saved measurements, or asks how many or how much of something that is not measured yet.
 ---
 
 # Measure a drawing
+
+Never give a count or size by eye as the answer. If the user only asked a question and it is not measured yet, say so and offer to measure it. If they asked you to measure or count, go ahead.
 
 1. **Look first.** Find the page and what is already measured on it. Ask only if the page or what to include is unclear.
 2. **Calibrate if needed.** Counts need no scale. Otherwise try `calibrate_page` without points first. If it fails, use one printed dimension, never a guess. If the scale is uncertain, ask the user to check it.

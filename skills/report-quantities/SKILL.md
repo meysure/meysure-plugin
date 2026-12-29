@@ -10,4 +10,6 @@ description: Report, compare or check quantities already saved in Meysure. Use w
 3. Say what is missing from the totals, such as uncalibrated measurements, and flag likely duplicates.
 4. Answer first, then a short table with units.
 
-Label anything you calculate yourself, and use only rates the user gave. Do not estimate what is not measured. Ask before fixing problems.
+Label anything you calculate yourself, and use only rates the user gave. Ask before fixing problems.
+
+If something is not measured, say so and offer to measure it. Do not estimate it or count it by eye. If the user agrees, follow measure-drawing.
