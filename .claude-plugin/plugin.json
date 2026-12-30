@@ -1,7 +1,7 @@
 {
   "name": "meysure",
   "displayName": "Meysure",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Measure drawings and report quantities from your Meysure projects.",
   "author": { "name": "Meysure", "url": "https://meysure.com/" },
   "homepage": "https://meysure.com/en/claude/",
